@@ -1,0 +1,14 @@
+{
+  "version": "v0.1",
+  "source_repo": "DAVIDJJX/env-workbench-claude",
+  "source_commit": "5578a22f8753fa12217af7b7ff27c86451e6f91a",
+  "reviewed_commit": "ad73e84d95d01f366a3e10a0a0712e20f8544850",
+  "pr": 1,
+  "published_files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assets/index-CApaIlDh.js": "885b9a031b69b09d4cf4595fc45b0b9bcd664c9f623dee04cb78dce9da3b57ba",
+    "assets/index-CIrJG8PR.css": "f059b40263849620488b1404725106a19b264512ba58cd257b6c399a2b6fa726",
+    "index.html": "88c96c0274db21f9f28f6b643a1bec5f1b5fcdfefc0560969cefb6d71c0fa5b4",
+    "version.json": "89b1493cc590f6e7954cab5a08313c0322b4fe7f10009ccfb0a6e1eef4693387"
+  }
+}
