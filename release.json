@@ -1,14 +1,14 @@
 {
-  "version": "v0.3.1",
+  "version": "v1.0",
   "source_repo": "DAVIDJJX/env-workbench-claude",
-  "source_commit": "cc3fb409f06860c0c5596e811e7e529a0427c997",
-  "reviewed_commit": "6637d2a7b472992b8e8c1df5949aa4c75c0e8df1",
-  "pr": 7,
+  "source_commit": "b898a3e76077bf0e06323e319d8ef4c0aa903dad",
+  "reviewed_commit": "97ae0449feb86cf24557f9c08d9c45c87f997db3",
+  "pr": 10,
   "published_files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "assets/index-1VDXMxUB.js": "7ce1d4a953a8c53fb11313da42dc3f2c7bc81a8966612133e618cecc678dbef8",
-    "assets/index-BmJj4iGU.css": "4e4cfa144bd226de0c780e81e69835e6901c462b086773a5a02775eedd845cb8",
-    "index.html": "d55a3541ac382c31f8db8085766ef82f0a324e0058818dc47d054cb65c685f2a",
-    "version.json": "d84e0177aaa0269e2f78897f13e6bcbd45e078145c6aa46ee3631a1685fb7a69"
+    "assets/index-DJ8WjNDX.css": "b40d6c0e73c71cc6b5b0e41067a8e0587d1c1a96bd1217f4170da07bed79e19b",
+    "assets/index-Dt6-LEgs.js": "7a4ad7d49c2d38df7b708f85971f07a5cca4dac96dfe140cd4dfe2c5422554c1",
+    "index.html": "c8723bebd4eebd08b4c9808d1d4aec7f7130b2dd3a706a3f7ab245d54d48b15d",
+    "version.json": "42a32b2e9e57e29ce02c57b7a5a3d2f5c7e5a579f5307b07057f99fafcbd6e72"
   }
 }
